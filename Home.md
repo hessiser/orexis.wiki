@@ -1,4 +1,4 @@
-> [!NOTE]
+> [!WARNING]
 The risk of receiving an infraction for using this and similar software is considered extremely low given server-client validation is easier to verify compared to an open-world game. While the application is implemented as a DLL that is loaded into the game process. Its function is limited to reading data and automating legitimate server–client requests. Server–client validation in this context is straightforward, and the tool does not generate abnormal server-side activity.\
 That said, this software does not comply with the game’s Terms of Service. By using it on official servers, you acknowledge and accept any associated risks. We cannot guarantee immunity from enforcement action by the publisher.
 
