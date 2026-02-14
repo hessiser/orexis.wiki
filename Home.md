@@ -36,9 +36,8 @@ plugins/
 
 ## 3. Launch the Game
 
-Start the game normally.
+Start the game normally. Next, install the [extension](https://github.com/NightKoneko/orexis-extension) for [Fribbels](http://fribbels.github.io/hsr-optimizer).
 
-If installed correctly, no additional configuration is required.
 
 # Fribbels Support
 ## Live Import
