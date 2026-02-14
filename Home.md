@@ -6,10 +6,9 @@ That said, this software does not comply with the game’s Terms of Service. By 
 
 ## 1. Install the Loader
 
-1. Navigate to the releases page and download the DLL:
-   👉 [https://github.com/hessiser/railway/releases](https://github.com/hessiser/railway/releases)
+1. Navigate to the releases page and download the [DLL](https://github.com/hessiser/railway/releases).
 
-2. Locate your game installation directory — this is the folder containing `StarRail.exe`
+2. Locate your game installation directory — this is the folder containing `StarRail.exe`.
 
 3. Extract the downloaded files directly into the same directory where `StarRail.exe` is located.
 
@@ -19,8 +18,7 @@ That said, this software does not comply with the game’s Terms of Service. By 
 
 1. Inside the same directory as `StarRail.exe`, create a new folder named `plugins`.
 
-2. Navigate to the plugin releases page and download the DLL:
-   👉 [https://github.com/hessiser/orexis/releases](https://github.com/hessiser/orexis/releases)
+2. Navigate to the plugin releases page and download the [DLL](https://github.com/hessiser/orexis/releases).
 
 3. Place the downloaded `.dll` file inside the `plugins` folder you created.
 
