@@ -39,3 +39,9 @@ plugins/
 Start the game normally.
 
 If installed correctly, no additional configuration is required.
+
+# Fribbels Support
+## Live Import
+<img width="967" height="379" alt="image" src="https://github.com/user-attachments/assets/37763473-5815-46fe-a7dc-d035b7e63f4f" />
+
+Set ``Websocket URL`` under ``Advanced Settings`` to ``ws://127.0.0.1:945/ws``. Toggle ``Enable Live Import (Recommended)`` and ``Enable updating characters' equipped relics and lightcones``.
