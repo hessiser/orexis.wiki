@@ -40,6 +40,9 @@ Start the game normally. Next, install the [extension](https://github.com/NightK
 
 
 # Fribbels Support
+> [!NOTE]
+This is not required for applying loadouts in-game. It helps to synchronize Fribbels with the changes.
+
 ## Live Import
 <img width="967" height="379" alt="image" src="https://github.com/user-attachments/assets/37763473-5815-46fe-a7dc-d035b7e63f4f" />
 
