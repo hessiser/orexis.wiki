@@ -40,10 +40,11 @@ Start the game normally. Next, install the [extension](https://github.com/NightK
 
 
 # Fribbels Support
-> [!NOTE]
-This is not required for applying loadouts in-game. It helps to synchronize Fribbels with the changes.
 
 ## Live Import
+> [!NOTE]
+This is not required for applying loadouts in-game. It just helps to synchronize Fribbels with the changes.
+
 <img width="967" height="379" alt="image" src="https://github.com/user-attachments/assets/37763473-5815-46fe-a7dc-d035b7e63f4f" />
 
 Set ``Websocket URL`` under ``Advanced Settings`` to ``ws://127.0.0.1:945/ws``. Toggle ``Enable Live Import (Recommended)`` and ``Enable updating characters' equipped relics and lightcones``.
